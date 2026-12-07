@@ -18,7 +18,6 @@ package main
 
 import (
 	"io"
-	"os"
 	"testing"
 	"time"
 
