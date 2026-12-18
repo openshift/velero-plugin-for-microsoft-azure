@@ -92,4 +92,4 @@ replace (
 	k8s.io/kubectl => k8s.io/kubectl v0.25.2
 )
 
-replace github.com/vmware-tanzu/velero => github.com/openshift/velero v0.10.2-0.20261023033737-872792ffd31c
+replace github.com/vmware-tanzu/velero => github.com/openshift/velero v0.10.2-0.20261216112205-b18cdc4c91df
